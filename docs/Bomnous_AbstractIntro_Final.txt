@@ -1,0 +1,33 @@
+SOFTWARE DEVELOPMENT PROJECT REPORT
+(SDLC Based Graduation Project)
+Project Title:
+Bomnous Shops: AI-Based Local Fashion Discovery Application
+Student: Boma Beyonce Bobmanuel
+Student ID: [ID]
+Department: Computer Programming
+Supervisor: Dr. Seren Başaran
+University: Near East University
+Year: 2026
+ABSTRACT
+Bomnous Shops is a mobile application that uses artificial intelligence to help users discover clothing from local fashion shops in North Cyprus. The app is built on a simple but urgent observation: fashion is the largest e-commerce category in Cyprus — holding 31.4% of market revenue in 2025 — yet 81% of local shoppers buy from overseas platforms because local inventory is difficult to find and compare. Local sellers, both traditional boutiques and Instagram-based informal shops, have no proper digital platform to reach buyers. Bomnous Shops is built to change that.
+The system includes an AI shopping assistant powered by Retrieval-Augmented Generation (RAG), which means the AI always searches real, live local product inventory before responding — so every recommendation is based on actual items from actual nearby shops, not generic global suggestions. The app also includes a virtual try-on feature with two modes: users can preview outfits on their own uploaded photo or on a personalised avatar built from their measurements. For sellers, a smart no-code product management dashboard makes listing and managing products accessible to any shop owner, regardless of technical background, with optional Instagram integration for sellers who already post their products on social media.
+The application was developed following the Software Development Life Cycle (SDLC) methodology, covering requirements analysis, system design, implementation, testing, and deployment. The results demonstrate that the system meaningfully improves fashion discovery for North Cyprus buyers while providing local sellers with a practical, AI-powered digital storefront for the first time.
+1. INTRODUCTION
+1.1 Background
+Fashion retail in North Cyprus is caught between two problems. Traditional boutiques are losing ground without digital tools, while a growing number of sellers operate entirely through Instagram pages and WhatsApp chats — posting products manually, taking orders over messages, and reaching only the followers they already have. Neither group has the infrastructure to compete in a market where 68.2% of transactions now happen on smartphones [8] and consumer expectations have shifted firmly toward personalised, mobile-first digital shopping.
+The result is a market where fashion demand exists — millennials in the region spend approximately €1,334 annually on fashion, Gen Z around €1,000 [8] — but 81% of that spending flows to overseas platforms like Shein and Zara because local options are invisible, unorganised, and difficult to discover. [8] Bomnous Shops is built to recapture that demand for local sellers.
+1.2 Problem Statement
+The core problem is fragmentation and invisibility. North Cyprus fashion has no central discovery point — local products are scattered across Instagram feeds, WhatsApp conversations, and individual shop windows with no search, no filter, and no AI layer to connect buyers with what they actually want. Specifically:
+81% of shoppers buy from overseas because local assortment is hard to find — not because they prefer global brands
+Product listings are spread across Instagram pages and WhatsApp chats with no unified browsing or search experience
+Buyers must physically visit stores or message sellers individually just to get basic product information
+Local sellers — both boutiques and Instagram-based — have no proper tools to manage inventory, reach new customers, or compete with global platforms
+Despite 68.2% of transactions happening on mobile, no local fashion platform exists that is built mobile-first for the North Cyprus market
+The result is avoidable money leaving the local economy — spent on overseas platforms simply because local fashion is too hard to discover.
+1.3 Project Objectives
+Bomnous Shops is built to directly solve these problems. The objectives of this project are:
+Develop a mobile application that centralises fashion discovery from local North Cyprus shops into one accessible platform
+Build an AI shopping assistant using RAG that recommends real clothing from nearby shops based on user preferences — style, size, budget, and occasion — in natural conversational language
+Create a virtual try-on system with two modes (photo-based and avatar-based) so users can preview outfits before visiting a store, addressing the high 50% save-rate engagement already seen for try-on features in the region
+Provide sellers with a smart no-code product management dashboard so that any seller — boutique owner or Instagram seller — can list and manage products without technical expertise
+Support Instagram integration so sellers who already post products on social media can import their inventory without starting from scratch

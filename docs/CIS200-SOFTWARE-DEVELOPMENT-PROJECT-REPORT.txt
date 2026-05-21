@@ -1,0 +1,193 @@
+SOFTWARE DEVELOPMENT PROJECT REPORT
+(SDLC Based Graduation Project)
+Project Title:AI-Based Local Fashion Shop Discovery Application
+Student:Boma Beyonce Bobmanuel
+Student ID:[ID]
+Department:Computer Programming
+Supervisor:Dr. Seren Başaran
+University:Near East University
+Year:2026
+ABSTRACT
+This project aims to develop a mobile application that helps users discover clothing items from local fashion stores. Currently, many sellers promote their products through social media platforms such as Instagram and WhatsApp, which makes searching and comparing items difficult for customers. The proposed system integrates a centralized product database with an AI chatbot that recommends suitable clothing items based on user preferences such as style, price range, and occasion. The system was developed following the Software Development Life Cycle (SDLC) methodology including requirements analysis, system design, implementation, testing, and deployment phases. The application was implemented using modern development tools including a mobile interface, backend server, and relational database. Testing results demonstrate that the system improves product search efficiency and provides a more organized platform for both buyers and sellers.
+1. INTRODUCTION
+1.1 Background
+The rapid development of digital technologies has transformed the retail industry. However, many small fashion businesses still rely on social media platforms to promote their products. This creates challenges for customers who must manually search through many pages to find suitable items.
+1.2 Problem Statement
+Current problems include:
+Product listings are scattered across social media
+Difficult search and filtering
+Time-consuming communication with sellers
+Lack of centralized product catalog
+1.3 Project Objectives
+The objectives of this project are:
+Develop a mobile application for product discovery
+Provide AI-based clothing recommendations
+Allow sellers to upload and manage products
+Provide easy communication between buyers and sellers
+2. SOFTWARE DEVELOPMENT LIFE CYCLE (SDLC)
+This project follows the Waterfall SDLC Model.
+Phases include:
+Requirements Analysis
+System Design
+Implementation
+Testing
+Deployment
+Maintenance
+3. PROJECT PLANNING
+3.1 Gantt Chart
+Project duration: 10 weeks
+Task
+Week1
+Week2
+Week3
+Week4
+Week5
+Week6
+Week7
+Week8
+Week9
+Week10
+Requirements
+█
+System Design
+█
+█
+Database Design
+█
+Development
+█
+█
+█
+█
+Testing
+█
+█
+Deployment
+█
+Documentation
+█
+█
+3.2 PERT Network Diagram
+Project task sequence:
+Task
+Activity
+Dependency
+A
+Requirements Analysis
+-
+B
+System Design
+A
+C
+Database Design
+B
+D
+Interface Development
+C
+E
+Backend Development
+C
+F
+System Integration
+D,E
+G
+Testing
+F
+H
+Deployment
+G
+PERT Network
+A → B → C → D → F → G → H            ↘              E
+Critical Path:
+A → B → C → D → F → G → H
+4. SYSTEM REQUIREMENTS
+4.1 Functional Requirements
+The system shall:
+Allow users to create accounts
+Allow users to login
+Allow product searching
+Provide AI clothing recommendations
+Allow sellers to upload products
+Allow filtering by price, size, and category
+4.2 Non-Functional Requirements
+Category
+Description
+Performance
+System response < 2 seconds
+Security
+Encrypted user authentication
+Usability
+Mobile friendly interface
+Scalability
+System should support many users
+5. SYSTEM DESIGN
+5.1 System Architecture
+Three-tier architecture:
+Presentation Layer(Mobile Application)Business Logic Layer(API Server)Data Layer(Database)
+6. UML DIAGRAMS
+6.1 Use Case Diagram
+Actors:
+User
+Seller
+Administrator
+          +-----------------------+User ---> | Register/Login        |User ---> | Search Product        |User ---> | Chat with AI          |User ---> | Contact Seller        |Seller -> | Upload Product        |Seller -> | Manage Listings       |Admin  -> | Manage Users          |          +-----------------------+
+6.2 Activity Diagram (Product Search)
+Start  |User enters search  |System checks database  |Products available? /          \Yes          No |            |Display      Showresults      "Not Found" |User selects product |End
+6.3 Sequence Diagram
+User → Mobile App → Server → Database1 User sends search request2 Server queries database3 Database returns results4 Server sends results5 Mobile app displays products,
+6.4 Class Diagram
+User---------userIDnameemailpasswordProduct---------productIDnamepricesizesellerIDSeller---------sellerIDstoreNamecontactInfo
+Relationships
+Seller --- uploads ---> ProductUser --- searches ---> Product
+7. DATABASE DESIGN
+ER Diagram (Simplified)
+User (userID, name, email, password)Seller (sellerID, storeName)Product (productID, name, price, size, sellerID)
+Relationships
+Seller (1) ---- (M) ProductUser   (M) ---- (M) Product
+8. IMPLEMENTATION
+Technologies used:
+Layer
+Technology
+Frontend
+Flutter / Android Studio
+Backend
+Node.js / Python Flask
+Database
+MySQL
+AI Chatbot
+OpenAI API
+9. TESTING
+Unit Testing
+Module
+Result
+Login
+Pass
+Search
+Pass
+Upload Product
+Pass
+System Testing
+Test Case
+Expected
+Result
+Search item
+Display results
+Pass
+Invalid login
+Error message
+Pass
+10. DEPLOYMENT
+Deployment environment:
+Cloud server
+Android APK distribution
+11. FUTURE IMPROVEMENTS
+Future system improvements include:
+Online payment integration
+Image-based clothing search
+Personalized recommendation system
+Seller analytics dashboard
+12. CONCLUSION
+The project successfully developed a mobile application that simplifies the process of discovering fashion products from local shops. The system demonstrates how modern software engineering methodologies and AI technologies can improve product search and customer experience.
+13. REFERENCES
+Pressman, R. (2019). Software Engineering: A Practitioner’s Approach.
+Sommerville, I. (2020). Software Engineering.
